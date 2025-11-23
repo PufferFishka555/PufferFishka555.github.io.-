@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(56, 54, 44);
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(128, 189, 243);
+    font-size: 250%;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(128, 189, 243);
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+ul{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+ol {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 255, 255);
+}
+
+a {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(204, 125, 23);
+}
+
+b {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 238, 0);
+}
+
+i {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(170, 170, 170);
+}
